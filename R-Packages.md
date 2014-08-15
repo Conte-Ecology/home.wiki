@@ -1,0 +1,16 @@
+This page will contain instructions on setting up and organizing R packages.
+
+## Guidelines
+
+Each package will:
+
+- be stored in its own git repository so that the `devtools::install_github()` function can be used for local installation. The name of the repo should be the same as the name of the package, and should have the prefix `conte` followed by the type of model or analysis it is used for (e.g. `conteFlow`)
+- will contain an example dataset in `*.Rdata`/`*.rda` format, which is stored in the `/data` directory. If other datasets need to be included but are not in binary `Rdata` format (e.g. geospatial data, or raw csv) then these should be stored in the directory `inst/extdata`. See [this StackOverflow discussion](http://stackoverflow.com/questions/13463103/inst-and-extdata-folders-in-r-packaging).
+- contain at least one vignette as an R markdown document that provides an example of how to use the package for performing an analysis or model run. See the [R Package Vignettes](R-Package-Vignettes) page for more details on how to set up and configure the package vignettes.
+
+## Tips & Tricks
+
+## References
+
+- [R Packages by Hadley Wickham](http://r-pkgs.had.co.nz/): upcoming book
+- [Writing an R Package from Scratch](http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/): tutorial and great starting point
