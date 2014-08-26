@@ -1,10 +1,6 @@
----
-title: Conte Ecology Group Style Guide
----
+# Style guide
 
-# Style guide {#style}
-
-Our group style guide is based on [Hadley Wickham's guide](http://r-pkgs.had.co.nz/style.html) but with slightly different naming guidelines because underscores are unpopular.
+Our group style guide is based on [Hadley Wickham's guide](http://r-pkgs.had.co.nz/style.html) but with slightly different naming guidelines because underscores are unpopular and a few specific naming conventions for our group.
 
 The formatR package, by Yihui Xie, makes it easier to clean up poorly formatted code. It can't do everything, but it can quickly get your code from terrible to pretty good. Make sure to read [the notes on the wiki](https://github.com/yihui/formatR/wiki) before using it.
 
