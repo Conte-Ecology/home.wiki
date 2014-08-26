@@ -11,7 +11,8 @@ Each package will:
 
 ## Tips & Tricks
 
-A good description of creating documentation for functions with the `roxygen2` package (same as `oxygenize` option in RStudio) can be found on the [CRAN site](http://cran.r-project.org/web/packages/roxygen2/vignettes/rd.html)
+A good description of creating documentation for functions with the `roxygen2` package (same as `oxygenize` option in RStudio) can be found on the [CRAN site](http://cran.r-project.org/web/packages/roxygen2/vignettes/rd.html). A template for a function is located in [this repository](https://raw.githubusercontent.com/Conte-Ecology/home/master/template-function-documentation.R).
+
 ## References
 
 - [R Packages by Hadley Wickham](http://r-pkgs.had.co.nz/): upcoming book
