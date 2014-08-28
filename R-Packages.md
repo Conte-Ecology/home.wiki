@@ -15,6 +15,8 @@ A good description of creating documentation for functions with the `roxygen2` p
 
 ## Function Documentation Template for oxygenize
 
+Use `@export` if you want the user to access the function and leave it out if the function will ONLY ever be used by other functions within the package.
+
 ```
 #' @title Name of the function
 #'
