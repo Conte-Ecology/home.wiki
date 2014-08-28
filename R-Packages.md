@@ -33,6 +33,7 @@ A good description of creating documentation for functions with the `roxygen2` p
 #' \dontrun{
 #' foo <- functionName(x, y)
 #' }
+#' @export
 functionName <- function(x, y) {
 bar <- x + y$count
 return(as.data.frame(bar))
