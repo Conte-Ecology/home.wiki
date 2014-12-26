@@ -19,17 +19,15 @@ This page serves as an internal project management system for the SHEDS team to 
 
 **Team: Jeff Walker, Chris Jennison, Kyle O'Neil**
 
-Status: the existing daily datasets used for the stream temperature model have loaded into the database
-
-Major Tasks:
-
-- [ ] Incorporate other model input datasets (catchments, covariates, daymet)
+- [X] Develop database schema for storing stream temperature data
+- [X] Import existing data used for stream temperature model
+- [ ] Import other model input datasets (catchments, covariates, daymet)
 
 ## Fish Database
 
 **Team: Jason Coombs**
 
-- [ ] Develop schema for storing fish data based on existing work
+- [ ] Develop schema for storing fish data based on previous work
 - [ ] Import existing data
 
 ----
@@ -41,7 +39,6 @@ Major Tasks:
 **Team: Dan Hocking, Ben Letcher, Kyle O'Neil**
 
 - [X] convert model scripts to R package - DH, KO
-- [ ] stream temperature model interface for reviewing calibration and making predictions - CJ, MH
 - [ ] use RStudio to run model on server - DH, JW
 - [ ] develop job queue system to run model from server - JW, CJ, MH
 - [ ] develop web interface for viewing model output and calibration - JW, CJ, MH
@@ -56,6 +53,7 @@ Major Tasks:
 - [ ] create scripts for running model on server - AR
 - [ ] use RStudio to run model on server - JW, AR
 - [ ] add streamflow model to job queue - JW
+- [ ] develop web interface for performing simulations and making predictions - JW, MH, CJ
 
 ## Fish Models
 
