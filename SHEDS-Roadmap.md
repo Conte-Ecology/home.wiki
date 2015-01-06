@@ -72,6 +72,14 @@ This page serves as an internal project management system for the SHEDS team to 
 - [ ] develop salamander occupancy model
 - [ ] develop integrated models?
 
+## Decision Models
+
+**Team: Rachel Katz, Evan Grant, Matt Hodge**
+
+- [ ] develop spatially explicit online survey for identifying management objectives
+- [ ] develop consequence model for each management alternative
+- [ ] develop optimization model for each decision maker and the watershed
+
 ----
 
 # Model output
