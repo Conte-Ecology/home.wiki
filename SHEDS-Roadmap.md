@@ -10,6 +10,8 @@ This page serves as an internal project management system for the SHEDS team to 
 - Dan Hocking
 - Kyle O'Neil
 - Ana Rosner
+- Evan Grant
+- Rachel Katz
 
 ----
 
@@ -27,6 +29,7 @@ This page serves as an internal project management system for the SHEDS team to 
 
 **Team: Jason Coombs**
 
+- [ ] Get permissions for existing data (PSU database)
 - [ ] Develop schema for storing fish data based on previous work
 - [ ] Import existing data
 
@@ -57,9 +60,26 @@ This page serves as an internal project management system for the SHEDS team to 
 
 ## Fish Models
 
-**Team: Ben Letcher, Jason Coombs**
+**Team: Ben Letcher, Dan Hocking, Evan Childress**
 
-- [ ] develop fish model (?)
+- [ ] finalize fish occupancy model - DH, BL
+- [ ] develop integrated models - EC, DH, BL
+
+## Salamander Models
+
+**Team: Evan Grant, Dan Hocking**
+
+- [ ] develop salamander occupancy model
+- [ ] develop integrated models?
+
+----
+
+# Model output
+
+**Team: Everyone**
+
+- [ ] Design model output page
+- [ ] develop D3 graphs of model output
 
 ----
 
