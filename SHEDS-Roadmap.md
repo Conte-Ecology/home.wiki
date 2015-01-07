@@ -30,9 +30,14 @@ This page serves as an internal project management system for the SHEDS team to 
 **Team: Jason Coombs**
 
 - [ ] Get permissions for existing data (PSU database)
-- [ ] Develop schema for storing fish data based on previous work
-- [ ] Import existing data
+- [ ] Import existing EBTJV presence/absence data
+- [ ] Develop schema and database for storing fish data based on previous and future work
 
+## EBTJV Assessment
+
+**Team: Jason Coombs**
+
+- [ ] Integrate catchment level assessment into sheds
 ----
 
 # Models
