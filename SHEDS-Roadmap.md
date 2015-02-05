@@ -17,7 +17,7 @@ This page serves as an internal project management system for the SHEDS team to 
 
 # SHEDS Web Application
 
-**Team: Jeff Walker, Chris Jennison, Kyle O'Neil**
+**Team: Jeff Walker, Chris Jennison**
 
 - [ ] [Release v0.2](https://github.com/walkerjeffd/conte-web-app/milestones/v0.2%20Release) with updates, bug fixes for database interfaces - JW, CJ
 
