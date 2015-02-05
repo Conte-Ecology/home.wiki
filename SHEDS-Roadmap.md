@@ -15,6 +15,12 @@ This page serves as an internal project management system for the SHEDS team to 
 
 ----
 
+# SHEDS Web Application
+
+**Team: Jeff Walker, Chris Jennison, Kyle O'Neil**
+
+- [ ] [Release v0.2](https://github.com/walkerjeffd/conte-web-app/milestones/v0.2%20Release) with updates, bug fixes for database interfaces - JW, CJ
+
 # Databases
 
 ## Stream Temperature Database
@@ -23,7 +29,7 @@ This page serves as an internal project management system for the SHEDS team to 
 
 - [X] Develop database schema for storing stream temperature data
 - [X] Import existing data used for stream temperature model
-- [ ] Import other model input datasets (catchments, covariates, daymet)
+- [X] Import other model input datasets (catchments, covariates, daymet)
 
 ## Fish Database
 
@@ -48,8 +54,9 @@ This page serves as an internal project management system for the SHEDS team to 
 **Team: Dan Hocking, Ben Letcher, Kyle O'Neil**
 
 - [X] convert model scripts to R package - DH, KO
-- [ ] use RStudio to run model on server - DH, JW
-- [ ] develop job queue system to run model from server - JW, CJ, MH
+- [X] use RStudio to run model on server - DH, JW
+- [X] develop job queue system to run model from server - JW, CJ, MH
+- [ ] update model scripts to run through job queue - JW, DH
 - [ ] develop web interface for viewing model output and calibration - JW, CJ, MH
 - [ ] develop web interface for making model predictions - JW, CJ, MH
 
