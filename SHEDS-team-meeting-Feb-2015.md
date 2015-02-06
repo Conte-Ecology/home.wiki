@@ -1,11 +1,13 @@
 # Meeting Agenda
 
 ## Meeting goals
+
 By the end of the meeting we would like to have:
-1) a list of the database components (what kind of data do we need to store in the database, who is responsible for putting the data together and defining schemas)
-2) a list of models (which models will we ultimately be running through sheds, who is developing the models, how will they be run, who the users will be)
-3) a list of decision support applications (who are the users and decisions that it will support, who is involved with each one and when do they need to be implemented). 
-4) list of releases (e.g. v0.2, 0.3, 0.4, ...) and a clear description of what features each release will contain, when each release will be scheduled, and who is doing what to meet that schedule.
+
+1. a list of the database components (what kind of data do we need to store in the database, who is responsible for putting the data together and defining schemas)
+2. a list of models (which models will we ultimately be running through sheds, who is developing the models, how will they be run, who the users will be)
+3. a list of decision support applications (who are the users and decisions that it will support, who is involved with each one and when do they need to be implemented). 
+4. list of releases (e.g. v0.2, 0.3, 0.4, ...) and a clear description of what features each release will contain, when each release will be scheduled, and who is doing what to meet that schedule.
 
 [SHEDS diagram - mouse over](https://www.lucidchart.com/publicSegments/view/54d50eac-e854-4386-897f-5f5b0a00c396/image.png)
 
