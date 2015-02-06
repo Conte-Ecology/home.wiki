@@ -1,0 +1,44 @@
+# Meeting Agenda
+
+## Meeting goals
+By the end of the meeting we would like to have:
+1) a list of the database components (what kind of data do we need to store in the database, who is responsible for putting the data together and defining schemas)
+2) a list of models (which models will we ultimately be running through sheds, who is developing the models, how will they be run, who the users will be)
+3) a list of decision support applications (who are the users and decisions that it will support, who is involved with each one and when do they need to be implemented). 
+4) list of releases (e.g. v0.2, 0.3, 0.4, ...) and a clear description of what features each release will contain, when each release will be scheduled, and who is doing what to meet that schedule.
+
+## Day 1 (Feb 12): SHEDS
+
+- introductions, overview of who is doing what, and how it is related/will be integrated with SHEDS
+- overview of SHEDS (overall application architecture, database, modularization, release schedules)
+- SHEDS roadmap (explain and review wiki page, this can be updated throughout the day)
+
+### Stream Temperature Database
+- summary of existing usage (which agencies/users have uploaded data already, who has shown interest)
+- review of major user requests (which to implement, which to hold off on?)
+- plans for v0.2 release (batch upload, improved maps, bug fixes)
+- quality control of temperature data (what are some automated checks, how can we use the model predictions to flag suspicious datasets)
+- NorEaST linkage (jeff will explain the initial retrieval from noreast, how much effort to spend linking noreast to sheds, or vice versa?)
+
+### Stream Temperature Model
+- brief description on the model (how it works, what it can be used for)
+- status of running it via SHEDS
+
+### Stream Flow Model (Ana)
+- next steps to integrate with SHEDS
+- who are the users for this?
+
+### Fish Data/Models (Jason/Ben)
+- status and plans (what do we have now, how will we store fish data, how do the models work, what kind(s) of interfaces do we need)
+
+### Decision Support Applications
+- culvert prioritization
+- stream temperature model (what decisions to support exactly?)
+- others?
+
+## Day 2 (Feb 13): Stream Temperature Model
+
+- overview of how the model works, what we can do with it (nested structure, derived metrics, daily predictions, etc)
+- review model scripts for calibration and prediction (demonstration/requirements of job queue workflow)
+- define data structures for storing model parameters/output in database
+- design user interface (maps of derived metrics, prediction timeseries)
