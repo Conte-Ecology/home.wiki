@@ -7,11 +7,13 @@ By the end of the meeting we would like to have:
 3) a list of decision support applications (who are the users and decisions that it will support, who is involved with each one and when do they need to be implemented). 
 4) list of releases (e.g. v0.2, 0.3, 0.4, ...) and a clear description of what features each release will contain, when each release will be scheduled, and who is doing what to meet that schedule.
 
+[SHEDS diagram](https://www.lucidchart.com/documents/edit/a3379230-4e24-466a-be07-1f74d5f0bad2)
+
 ## Day 1 (Feb 12): SHEDS
 
 - introductions, overview of who is doing what, and how it is related/will be integrated with SHEDS
 - overview of SHEDS (overall application architecture, database, modularization, release schedules)
-- SHEDS roadmap (explain and review wiki page, this can be updated throughout the day)
+- SHEDS roadmap (explain and review [wiki page](https://github.com/Conte-Ecology/home/wiki/SHEDS-Roadmap), this can be updated throughout the day)
 
 ### Stream Temperature Database
 - summary of existing usage (which agencies/users have uploaded data already, who has shown interest)
@@ -19,6 +21,15 @@ By the end of the meeting we would like to have:
 - plans for v0.2 release (batch upload, improved maps, bug fixes)
 - quality control of temperature data (what are some automated checks, how can we use the model predictions to flag suspicious datasets)
 - NorEaST linkage (jeff will explain the initial retrieval from noreast, how much effort to spend linking noreast to sheds, or vice versa?)
+
+### Input variable and output database(s)
+- what's in the database now, what needs to get added?
+- how will we update new input variable data?
+- how will model output be updated and stored?
+- how will model output be linked to graphs
+
+### Expert model database
+- what will this look like and how will it be linked?
 
 ### Stream Temperature Model
 - brief description on the model (how it works, what it can be used for)
@@ -31,7 +42,12 @@ By the end of the meeting we would like to have:
 ### Fish Data/Models (Jason/Ben)
 - status and plans (what do we have now, how will we store fish data, how do the models work, what kind(s) of interfaces do we need)
 
+### Expert models 
+- status and plans
+
 ### Decision Support Applications
+
+
 - culvert prioritization
 - stream temperature model (what decisions to support exactly?)
 - others?
