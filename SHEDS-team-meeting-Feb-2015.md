@@ -59,4 +59,5 @@ By the end of the meeting we would like to have:
 - review model scripts for calibration and prediction (demonstration/requirements of job queue workflow)
 - define data structures for storing model parameters/output in database
 - design user interface (maps of derived metrics, prediction timeseries)
-- [9-Step Design Process](https://medium.com/@idmloco/9-steps-to-interactive-data-visualizations-9a9eac5ff8d0)
+    - taxonomy of visualization (matt)
+    - [9-Step Design Process](https://medium.com/@idmloco/9-steps-to-interactive-data-visualizations-9a9eac5ff8d0)
