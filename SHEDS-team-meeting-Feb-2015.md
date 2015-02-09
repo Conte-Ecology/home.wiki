@@ -15,6 +15,7 @@ By the end of the meeting we would like to have:
 - introductions, overview of who is doing what, and how it is related/will be integrated with SHEDS
 - overview of SHEDS (overall application architecture, database, modularization, release schedules)
 - SHEDS roadmap (explain and review [wiki page](https://github.com/Conte-Ecology/home/wiki/SHEDS-Roadmap), this can be updated throughout the day)
+- project management discussion (github issues and milestones) 
 
 ### Stream Temperature Database
 - summary of existing usage (which agencies/users have uploaded data already, who has shown interest)
