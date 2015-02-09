@@ -1,5 +1,3 @@
-# Meeting Agenda
-
 ## Meeting goals
 
 By the end of the meeting we would like to have:
@@ -49,7 +47,6 @@ By the end of the meeting we would like to have:
 - status and plans
 
 ### Decision Support Applications
-
 
 - culvert prioritization
 - stream temperature model (what decisions to support exactly?)
