@@ -61,4 +61,4 @@ By the end of the meeting we would like to have:
 - define data structures for storing model parameters/output in database
 - design user interface (maps of derived metrics, prediction timeseries)
     - taxonomy of visualization (matt)
-    - [9-Step Design Process](https://medium.com/@idmloco/9-steps-to-interactive-data-visualizations-9a9eac5ff8d0)
+    - [9-Step Design Process](https://docs.google.com/document/d/1dHAEgedTqRKZFIjYb9azYXa9UyNbB3vQsPJGkNaDOog/edit?usp=sharing)
