@@ -24,6 +24,7 @@ By the end of the meeting we would like to have:
 - review of major user requests (which to implement, which to hold off on?)
 - plans for v0.2 release (batch upload, improved maps, bug fixes)
 - quality control of temperature data (what are some automated checks, how can we use the model predictions to flag suspicious datasets)
+- how to handle different measurement frequencies and compute daily means
 - NorEaST linkage (jeff will explain the initial retrieval from noreast, how much effort to spend linking noreast to sheds, or vice versa?)
 
 ### Input variable and output database(s)
