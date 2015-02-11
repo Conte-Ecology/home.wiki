@@ -7,6 +7,7 @@ By the end of the meeting we would like to have:
 3. a list of decision support applications (who are the users and decisions that it will support, who is involved with each one and when do they need to be implemented). 
 4. list of releases (e.g. v0.2, 0.3, 0.4, ...) and a clear description of what features each release will contain, when each release will be scheduled, and who is doing what to meet that schedule.
 5. a project management workflow for tracking major tasks and milestones
+6. Katz added (?) - a conceptual model for developing a spatially explicit web-survey for identifying management objectives/values and range of common management actions across the NE
 
 ![SHEDS diagram - mouse over](https://www.lucidchart.com/publicSegments/view/54d50eac-e854-4386-897f-5f5b0a00c396/image.png)
 
