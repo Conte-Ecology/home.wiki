@@ -40,8 +40,15 @@ By the end of the meeting we would like to have:
 - status of running it via SHEDS
 
 ### Stream Flow Model (Ana)
+- brief description of the model
 - next steps to integrate with SHEDS
+    - incorporating climate data (and flow data?) into SHEDS database 
+    - modifying scripts to use new data structure and run via SHEDS
 - who are the users for this?
+- what outputs/products to make available from SHEDS?
+    - i.e. time-series for single site, averages for numerous sites, flood exceedance probabilities from AMS, etc 
+- support for simulated/future climate scenarios?
+    - do users need to provide these time-series, or does SHEDS provide GCMs, weather generator output, etc
 
 ### Fish Data/Models (Jason/Ben)
 - status and plans (what do we have now, how will we store fish data, how do the models work, what kind(s) of interfaces do we need)
