@@ -61,7 +61,8 @@ By the end of the meeting we would like to have:
 
 - culvert prioritization
 - stream temperature model (what decisions to support exactly?)
-- others?
+- others? 
+- RAK added (?): Scenario planning for a subset of outputs and management levers/actions (motivated by workshops)
 
 ## Day 2 (Feb 13): Stream Temperature Model
 
