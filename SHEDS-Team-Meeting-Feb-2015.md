@@ -1,4 +1,5 @@
 ## Meeting goals
+Conte lab, 8:30 - 5:00
 
 By the end of the meeting we would like to have:
 
