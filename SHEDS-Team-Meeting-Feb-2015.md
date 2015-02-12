@@ -1,6 +1,8 @@
 ## Meeting goals
 Conte lab, 8:30 - 5:00
 
+[Meeting Notes Google Doc](https://docs.google.com/document/d/1R0Ih4Hdgru361NmgBUsjMErt0Bl3nx4fyT_3PqXGaa8/edit?usp=sharing)
+
 By the end of the meeting we would like to have:
 
 1. a list of the database components (what kind of data do we need to store in the database, who is responsible for putting the data together and defining schemas)
