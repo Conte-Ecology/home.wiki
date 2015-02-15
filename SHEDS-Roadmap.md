@@ -1,5 +1,3 @@
-This page serves as an internal project management system for the SHEDS team to keep track of major milestones and tasks.
-
 **Team Members:**
 
 - Jeff Walker
@@ -13,99 +11,27 @@ This page serves as an internal project management system for the SHEDS team to 
 - Evan Grant
 - Rachel Katz
 
-----
+**Roadmap**
 
-# SHEDS Web Application
+Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecology/home/issues) and [milestones](https://github.com/Conte-Ecology/home/milestones) in this repo. Based on the Feb 12-13 meeting, an overview of this roadmap includes:
 
-**Team: Jeff Walker, Chris Jennison**
-
-- [ ] [Release v0.2](https://github.com/walkerjeffd/conte-web-app/milestones/v0.2%20Release) with updates, bug fixes for database interfaces - JW, CJ
-
-# Databases
-
-## Stream Temperature Database
-
-**Team: Jeff Walker, Chris Jennison, Kyle O'Neil**
-
-- [X] Develop database schema for storing stream temperature data
-- [X] Import existing data used for stream temperature model
-- [X] Import other model input datasets (catchments, covariates, daymet)
-
-## Fish Database
-
-**Team: Jason Coombs**
-
-- [ ] Get permissions for existing data (PSU database)
-- [ ] Import existing EBTJV presence/absence data
-- [ ] Develop schema and database for storing fish data based on previous and future work
-
-## EBTJV Assessment
-
-**Team: Jason Coombs**
-
-- [ ] Integrate catchment level assessment into SHEDS
-
-----
-
-# Models
-
-## Stream Temperature Model
-
-**Team: Dan Hocking, Ben Letcher, Kyle O'Neil**
-
-- [X] convert model scripts to R package - DH, KO
-- [X] use RStudio to run model on server - DH, JW
-- [X] develop job queue system to run model from server - JW, CJ, MH
-- [ ] update model scripts to run through job queue - JW, DH
-- [ ] develop web interface for viewing model output and calibration - JW, CJ, MH
-- [ ] develop web interface for making model predictions - JW, CJ, MH
-
-## Streamflow Model
-
-**Team: Ana Rosner**
-
-- [X] convert model scripts to R package - AR
-- [ ] add input data to the database - JW
-- [ ] create scripts for running model on server - AR
-- [ ] use RStudio to run model on server - JW, AR
-- [ ] add streamflow model to job queue - JW
-- [ ] develop web interface for performing simulations and making predictions - JW, MH, CJ
-
-## Fish Models
-
-**Team: Ben Letcher, Dan Hocking, Evan Childress**
-
-- [ ] finalize fish occupancy model - DH, BL
-- [ ] develop integrated models - EC, DH, BL
-
-## Salamander Models
-
-**Team: Evan Grant, Dan Hocking**
-
-- [ ] develop salamander occupancy model
-- [ ] develop integrated models?
-
-## Decision Models
-
-**Team: Rachel Katz, Evan Grant, Matt Hodge**
-
-- [ ] develop spatially explicit online survey for identifying management objectives
-- [ ] develop consequence model for each management alternative
-- [ ] develop optimization model for each decision maker and the watershed
-
-----
-
-# Model output
-
-**Team: Everyone**
-
-- [ ] Design model output page
-- [ ] develop D3 graphs of model output
-
-----
-
-# Decision Support Systems
-
-- [ ] Culvert Prioritization (MADOT)
-
-What other types of decision support systems?
+- [Priority 1 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%201%20Tasks) (June 1)
+    - Migrate from Felek to Osensai (Chris)
+    - Update SHEDS theme and splash page (Jeff/Chris)
+    - Wrap up stream temperature database and model (Jeff/Chris/Dan/Kyle)
+    - Data explorer interface (Jeff/Chris/Matt)
+    - Values mapping application (Matt/Rachel/Evan)
+    - Initial fish database and model (Brook Trout Occupancy) (Dan/Jason)
+    - MADOT Culvert Database (Jason/Ben/Ana)
+- [Priority 2 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%202%20Tasks) (Aug 15)
+    - MADOT Decision Support Module (Jason/Ben/Ana)
+    - Stream Temperature Decision Support Module (Ben/Jeff)
+- [Priority 3 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%203%20Tasks) (No Due Date)
+    - Other Biological Models (Evan/Rachel/Dan)
+    - Biological Database (Jason)
+- [Priority 4 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%204%20Tasks) (No Due Date)
+    - Stream Temperature Batch Upload Interface (Jeff/Chris)
+    - Flow Model Interface (Jeff/Ana)
+    - Future Climate Conditions (Jeff/Ana/Ben/Rachel)
+    - SDM Decision Modules for Deerfield and Merrimack (Rachel/Evan/Jeff)
+    - EBTJV Integration (Jason/Ben)
