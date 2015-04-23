@@ -25,6 +25,7 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
   - [ ] Values mapping application (Matt/Rachel/Evan)
   - [ ] Initial fish model (Brook Trout Occupancy) (Dan/Jason)
   - [ ] MADOT Culvert Database (Jason/Ben/Ana)
+  - [ ] SHEDS Marketing and Publicity (Ben)
 
 - [Priority 2 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%202%20Tasks) (Aug 15)
 
