@@ -20,7 +20,8 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
   - [x] Migrate from Felek to Osensai (Chris)
   - [X] Update SHEDS theme and splash page (Jeff/Chris)
   - [ ] Wrap up stream temperature database and model (Jeff/Chris/Dan/Kyle)
-  - [ ] Data explorer interface (Jeff/Chris/Matt)
+  - [ ] Data explorer interface (ICE) (Jeff/Chris/Matt)
+  - [ ] Stream Temperature Batch Upload Interface (Chris/Jeff)
   - [ ] Values mapping application (Matt/Rachel/Evan)
   - [ ] Initial fish model (Brook Trout Occupancy) (Dan/Jason)
   - [ ] MADOT Culvert Database (Jason/Ben/Ana)
@@ -29,6 +30,7 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
 
   - [ ] MADOT Decision Support Module (Jason/Ben/Ana)
   - [ ] Stream Temperature Decision Support Module (Ben/Jeff)
+  - [ ] Stream Temperature Database QAQC Interfaces (Jeff/Chris)
   - [ ] Fish Database (Dan/Jason)
 
 - [Priority 3 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%203%20Tasks) (No Due Date)
@@ -38,7 +40,6 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
 
 - [Priority 4 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%204%20Tasks) (No Due Date)
 
-  - [ ] Stream Temperature Batch Upload Interface (Jeff/Chris)
   - [ ] Flow Model Interface (Jeff/Ana)
   - [ ] Future Climate Conditions (Jeff/Ana/Ben/Rachel)
   - [ ] SDM Decision Modules for Deerfield and Merrimack (Rachel/Evan/Jeff)
