@@ -11,8 +11,14 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 
 ## SHEDS Application
 
-- [walkerjeffd/conte-web-app](https://github.com/walkerjeffd/conte-web-app/): node.js and angular web application for SHEDS
-- [https://github.com/cjennison/shedsModelQueue](https://github.com/cjennison/shedsModelQueue): node.js/kue job queue worker for running models in SHEDS
+- [walkerjeffd/conte-web-app](https://github.com/walkerjeffd/conte-web-app/): node.js and angular web application for SHEDS (private)
+- [cjennison/shedsModelQueue](https://github.com/cjennison/shedsModelQueue): node.js/kue job queue worker for running models in SHEDS
+- [Conte-Ecology/shedsProxy](https://github.com/Conte-Ecology/shedsProxy): node.js reverse proxy for handling sub-domains and routing modules
+
+## SHEDS Modules
+
+- [walkerjeffd/shedsICE](https://github.com/walkerjeffd/shedsICE): Interactive Catchment Explorer (private)
+- [HWR-llc/vma](https://github.com/HWR-llc/vma): Values Mapping Application
 
 ## Stream Temperature Model
 
