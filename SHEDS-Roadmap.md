@@ -17,7 +17,7 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
 
 - [Priority 1 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%201%20Tasks) (June 1)
 
-  - [x] Migrate from Felek to Osensai (Chris)
+  - [x] Migrate from Felek to Osensei (Chris)
   - [X] Update SHEDS theme and splash page (Jeff/Chris)
   - [ ] Wrap up stream temperature database and model (Jeff/Chris/Dan/Kyle)
   - [ ] Data explorer interface (ICE) (Jeff/Chris/Matt)
