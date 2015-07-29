@@ -27,13 +27,16 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
 
 - [Priority 2 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%202%20Tasks) (Sep 1)
 
-  - [ ] Stream Temperature Model Module (Ben/Jeff/Matt)
-  - [ ] Stream Temperature Upload Interface (Jeff/Chris)
-  - [ ] Stream Temperature Database QAQC Interfaces (Jeff/Chris)
+  - [ ] Stream Temperature Model Module (Matt/Jeff)
+  - [ ] Stream Temperature Upload Interface (Jeff)
+  - [ ] Stream Temperature Database QAQC Interfaces (Jeff)
   - [ ] MADOT Culvert Database (Jason/Ben/Ana)
 
 - [Priority 3 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%203%20Tasks) (No Due Date)
 
+  - [ ] ICE v2 (Jeff) - Add HUC option to Region Filter, port to AngularJS, Multi-variate Weighted Metric
+  - [ ] Visualizing Uncertainty (Jeff/Matt/Ben) - Explore visualizations for understanding uncertainty
+  - [ ] Catchment delineation downloader interface (Jeff)
   - [ ] Fish Database (Dan/Jason)
   - [ ] MADOT Decision Support Module (Jason/Ben/Ana)
   - [ ] Other Biological Models (Evan/Rachel/Dan)
