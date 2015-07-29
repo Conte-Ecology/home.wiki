@@ -19,23 +19,23 @@ Long-term scheduling is handled using the [issues](https://github.com/Conte-Ecol
 
   - [x] Migrate from Felek to Osensei (Chris)
   - [X] Update SHEDS theme and splash page (Jeff/Chris)
-  - [ ] Wrap up stream temperature database and model (Jeff/Chris/Dan/Kyle)
-  - [ ] Data explorer interface (ICE) (Jeff/Chris/Matt)
-  - [ ] Stream Temperature Batch Upload Interface (Chris/Jeff)
-  - [ ] Values mapping application (Matt/Rachel/Evan)
-  - [ ] Initial fish model (Brook Trout Occupancy) (Dan/Jason)
-  - [ ] MADOT Culvert Database (Jason/Ben/Ana)
-  - [ ] SHEDS Marketing and Publicity (Ben)
+  - [X] Data explorer interface (ICE) (Jeff/Chris/Matt)
+  - [X] Wrap up stream temperature database and model (Jeff/Chris/Dan/Kyle)
+  - [X] Values mapping application (Matt/Rachel/Evan)
+  - [X] Initial fish model (Brook Trout Occupancy) (Dan/Jason)
+  - [X] SHEDS Marketing and Publicity (Ben)
 
-- [Priority 2 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%202%20Tasks) (Aug 15)
+- [Priority 2 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%202%20Tasks) (Sep 1)
 
-  - [ ] MADOT Decision Support Module (Jason/Ben/Ana)
-  - [ ] Stream Temperature Decision Support Module (Ben/Jeff)
+  - [ ] Stream Temperature Model Module (Ben/Jeff/Matt)
+  - [ ] Stream Temperature Upload Interface (Jeff/Chris)
   - [ ] Stream Temperature Database QAQC Interfaces (Jeff/Chris)
-  - [ ] Fish Database (Dan/Jason)
+  - [ ] MADOT Culvert Database (Jason/Ben/Ana)
 
 - [Priority 3 Milestone](https://github.com/Conte-Ecology/home/milestones/Priority%203%20Tasks) (No Due Date)
 
+  - [ ] Fish Database (Dan/Jason)
+  - [ ] MADOT Decision Support Module (Jason/Ben/Ana)
   - [ ] Other Biological Models (Evan/Rachel/Dan)
   - [ ] Biological Database (Jason)
 
