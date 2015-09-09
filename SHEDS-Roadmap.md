@@ -1,11 +1,10 @@
 **Team Members:**
 
-- Jeff Walker
-- Chris Jennison
-- Matt Hodge
-- Jason Coombs
 - Ben Letcher
+- Jeff Walker
+- Jason Coombs
 - Dan Hocking
+- Matt Hodge
 - Kyle O'Neil
 - Ana Rosner
 - Evan Grant
