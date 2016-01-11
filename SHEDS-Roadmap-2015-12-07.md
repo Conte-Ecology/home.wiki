@@ -5,7 +5,7 @@
 - [ ] Finish Stream Temp DB (Jeff)
   - Launch v2
   - Add flagging/QAQC (end of 2015)
-- [ ] SHEDS Homepage (Jeff, end of 2015)
+- [X] SHEDS Homepage (Jeff, end of 2015)
   - Datasets -> Models -> Data Visualizations -> Decision Tools
   - Datasets: stream temp DB, catchment delineation/covariates
   - Models: stream temp model, fish occupancy
