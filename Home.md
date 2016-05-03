@@ -11,13 +11,16 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 
 ## SHEDS Application
 
-- [walkerjeffd/conte-web-app](https://github.com/walkerjeffd/conte-web-app/): node.js and angular web application for SHEDS (private)
-- [cjennison/shedsModelQueue](https://github.com/cjennison/shedsModelQueue): node.js/kue job queue worker for running models in SHEDS
-- [Conte-Ecology/shedsProxy](https://github.com/Conte-Ecology/shedsProxy): node.js reverse proxy for handling sub-domains and routing modules
+- [walkerjeffd/sheds-home](https://github.com/walkerjeffd/sheds-home/): SHEDS homepage viewable at ecosheds.org, static HTML and CSS (private)
+- [walkerjeffd/sheds-db](https://github.com/walkerjeffd/sheds-db/): node.js and angular web application for SHEDS database (private)
+- [walkerjeffd/sheds-tools](https://github.com/walkerjeffd/sheds-tools/): various scripts and configuration files for running SHEDS (e.g. nginx, pm2, goaccess, backup) (private)
 
 ## SHEDS Modules
 
-- [walkerjeffd/shedsICE](https://github.com/walkerjeffd/shedsICE): Interactive Catchment Explorer (private)
+- [walkerjeffd/sheds-ice](https://github.com/walkerjeffd/sheds-ice): Interactive Catchment Explorer for SHEDS (private)
+- [walkerjeffd/ice-champ](https://github.com/walkerjeffd/ice-champ): Interactive Catchment Explorer for CHaMP (private)
+- [walkerjeffd/ice-deerfield](https://github.com/walkerjeffd/ice-deerfield): Interactive Catchment Explorer for the Deerfield River Watershed (private)
+- [walkerjeffd/ice-ebtjv](https://github.com/walkerjeffd/ice-ebtjv): Interactive Catchment Explorer for EBTJV (private)
 - [HWR-llc/vma](https://github.com/HWR-llc/vma): Values Mapping Application
 
 ## Stream Temperature Model
