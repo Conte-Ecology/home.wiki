@@ -30,7 +30,7 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 - [Conte-Ecology/conteStreamTemperature_northeast](https://github.com/Conte-Ecology/conteStreamTemperature_northeast): application of stream temperature in the northeast
 - [Conte-Ecology/conteStreamTemperature_westbrook](https://github.com/Conte-Ecology/conteStreamTemperature_westbrook): application of stream temperature model for West Brook
 - [Conte-Ecology/conteStreamTemperature_northernRockies](https://github.com/Conte-Ecology/conteStreamTemperature_northernRockies): application of stream temperature model to Northern Rockies
-- [djhocking/Conte_Web_System](https://github.com/djhocking/Conte_Web_System): R scripts for pre-processing raw stream temperature data for SHEDS database, example files (**deprecated**, see [walkerjeffd/sheds-db-data-conversion])
+- [djhocking/Conte_Web_System](https://github.com/djhocking/Conte_Web_System): R scripts for pre-processing raw stream temperature data for SHEDS database, example files (**deprecated**, see `walkerjeffd/sheds-db-data-conversion`)
 
 ## Input Datasets
 
