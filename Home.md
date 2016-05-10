@@ -37,6 +37,7 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 - [Conte-Ecology/basinCharacteristics](https://github.com/Conte-Ecology/basinCharacteristics): R scripts for computing basin characteristics/covariates for stream temperature model
 - [Conte-Ecology/spatialAverageDaymet](https://github.com/Conte-Ecology/spatialAverageDaymet): R scripts for processing raw daymet data to compute means across catchments
 - [Conte-Ecology/daymetClimateData](https://github.com/Conte-Ecology/daymetClimateData): R scripts for pre-processing daymet data
+- [walkerjeffd/sheds-db-data-conversion](https://github.com/walkerjeffd/sheds-db-data-conversion): R scripts for processing raw stream temperature data received from agencies (private)
 
 ## Streamflow Model
 
