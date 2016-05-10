@@ -18,9 +18,10 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 ## SHEDS Modules
 
 - [walkerjeffd/sheds-ice](https://github.com/walkerjeffd/sheds-ice): Interactive Catchment Explorer for SHEDS (private)
-- [walkerjeffd/ice-champ](https://github.com/walkerjeffd/ice-champ): Interactive Catchment Explorer for CHaMP (private)
+- [walkerjeffd/ice-champ](https://github.com/walkerjeffd/ice-champ): Interactive Catchment Explorer for Columbia River Habitat and Monitoring Program (CHaMP) (private)
 - [walkerjeffd/ice-deerfield](https://github.com/walkerjeffd/ice-deerfield): Interactive Catchment Explorer for the Deerfield River Watershed (private)
-- [walkerjeffd/ice-ebtjv](https://github.com/walkerjeffd/ice-ebtjv): Interactive Catchment Explorer for EBTJV (private)
+- [walkerjeffd/ice-ebtjv](https://github.com/walkerjeffd/ice-ebtjv): Interactive Catchment Explorer for Eastern Brook Trout Joint Venture (EBTJV) (private)
+- [walkerjeffd/ice-dsl](https://github.com/walkerjeffd/ice-dsl): Interactive Catchment Explorer for Designing Sustainable Landscapes (DSL) (private)
 - [HWR-llc/vma](https://github.com/HWR-llc/vma): Values Mapping Application
 
 ## Stream Temperature Model
