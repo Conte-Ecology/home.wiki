@@ -40,6 +40,10 @@ The following list provides a brief description of each repo in the Conte-Ecolog
 - [Conte-Ecology/daymetClimateData](https://github.com/Conte-Ecology/daymetClimateData): R scripts for pre-processing daymet data
 - [walkerjeffd/sheds-db-data-conversion](https://github.com/walkerjeffd/sheds-db-data-conversion): R scripts for processing raw stream temperature data received from agencies (private)
 
+## Documentation
+
+- [walkerjeffd/sheds-knitr-web](https://github.com/walkerjeffd/sheds-knitr-web): R markdown template for generating SHEDS documentation using github pages
+
 ## Streamflow Model
 
 - [anarosner/conteStreamflow](https://github.com/anarosner/conteStreamflow): R package for streamflow model
